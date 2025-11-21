@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/portfolio-xmail/static/css/main.87649b2b.css",
+    "main.js": "/portfolio-xmail/static/js/main.9f56b43a.js",
+    "static/js/453.61178612.chunk.js": "/portfolio-xmail/static/js/453.61178612.chunk.js",
+    "index.html": "/portfolio-xmail/index.html",
+    "main.87649b2b.css.map": "/portfolio-xmail/static/css/main.87649b2b.css.map",
+    "main.9f56b43a.js.map": "/portfolio-xmail/static/js/main.9f56b43a.js.map",
+    "453.61178612.chunk.js.map": "/portfolio-xmail/static/js/453.61178612.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87649b2b.css",
+    "static/js/main.9f56b43a.js"
+  ]
+}
